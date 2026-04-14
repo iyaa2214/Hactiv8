@@ -1,0 +1,8 @@
+# Mengabaikan folder dependency
+node_modules/
+
+# Mengabaikan file lock
+package-lock.json
+
+# Mengabaikan file konfigurasi rahasia (API Key)
+.env
